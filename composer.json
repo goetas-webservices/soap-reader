@@ -16,8 +16,8 @@
   ],
   "license": "MIT",
   "require": {
-    "php": ">=7.1",
-    "goetas-webservices/wsdl-reader": "^0.3"
+    "php": ">=7.1|^8.0",
+    "goetas-webservices/wsdl-reader": "*"
   },
   "require-dev": {
     "phpunit/phpunit": "^7.0|^8.0"
@@ -34,7 +34,7 @@
   },
   "extra": {
     "branch-alias": {
-      "dev-master": "0.3-dev"
+      "dev-master": "0.4"
     }
   }
 }
